@@ -1,0 +1,12 @@
+{
+  "name": "trestlectl",
+  "version": "0.1.0",
+  "description": "Sanitize exported full-stack apps, migrate PostgreSQL via pure-Rust COPY, and deploy Dockerlessly to Neon, Fly.io, and Netlify.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "trestle": {
+      "command": "node",
+      "args": ["${extensionPath}/scripts/bootstrap.js", "mcp"]
+    }
+  }
+}

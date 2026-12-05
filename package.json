@@ -1,0 +1,35 @@
+{
+  "name": "@tenonwork/trestlectl",
+  "version": "0.1.0",
+  "description": "Trestle by Tenonwork — Clean-room full-stack codebase sanitizer, pure-Rust Postgres COPY migrator, and Dockerless cloud CLI/MCP server.",
+  "license": "MIT OR Apache-2.0",
+  "author": "Tenonwork",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tenonwork/trestle-extension.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "trestlectl": "./scripts/bootstrap.js"
+  },
+  "files": [
+    "gemini-extension.json",
+    "GEMINI.md",
+    "scripts/bootstrap.js",
+    "install.ps1",
+    "install.sh",
+    "README.md"
+  ],
+  "keywords": [
+    "trestle",
+    "trestlectl",
+    "mcp",
+    "gemini-cli-extension",
+    "neon",
+    "fly-io",
+    "netlify",
+    "postgres"
+  ]
+}
